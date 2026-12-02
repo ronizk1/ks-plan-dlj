@@ -1,6 +1,6 @@
 {
   "client": "gigi-keystone",
-  "approvalPage": "strategy-site/index.html#p2",
+  "approvalPage": "https://ronizk1.github.io/ks-plan-dlj/#p2",
   "campaigns": [
     {
       "id": "leads-site-1",
